@@ -1,0 +1,44 @@
+/* ===== FONTS ===== */
+
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  src: url('../assets/fonts/BarlowSemiCondensed-SemiBold.ttf');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BarlowSemiCondensed';
+  src: url('../assets/fonts/BarlowSemiCondensed-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* ===== TAILWIND THEME TOKENS ===== */
+@theme {
+  /*  Primary */
+
+  --Gold-500: hsl(39, 89%, 49%);
+  --Gold-600: hsl(28, 76%, 44%);
+  --Blue-500: hsl(230, 89%, 62%);
+  --Blue-700: hsl(229, 64%, 46%);
+  --Red-600: hsl(349, 71%, 52%);
+  --Red-800: hsl(347, 75%, 35%);
+  --Purple-600: hsl(261, 73%, 60%);
+  --Purple-700: hsl(261, 51%, 44%);
+  --Light-blue-400: hsl(189, 59%, 53%);
+  --Light-blue-500: hsl(194, 58%, 42%);
+
+  /*Neutral */
+
+  --Navy-900: hsl(229, 25%, 31%);
+  --Blue-700: hsl(229, 64%, 46%);
+  --Gray-600: hsl(246, 11%, 37%);
+
+  /* Background */
+
+  --Radial-Gradient: hsl(214, 47%, 23%) to hsl(237, 48%, 15%);
+
+  /* Fonts  */
+  --font-primary: 'Barlow Semi Condensed', sans-serif;
+}
