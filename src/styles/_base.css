@@ -1,6 +1,10 @@
 @layer base {
   html,
   body {
-    @apply font-primary bg-gray-600;
+    @apply min-h-screen font-primary bg-[linear-gradient(180deg,hsl(214,47%,23%),hsl(237,48%,15%))];
+  }
+
+  body {
+    @apply flex flex-col py-10 overflow-hidden;
   }
 }
