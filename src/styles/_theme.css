@@ -18,22 +18,28 @@
 @theme {
   /*  Primary */
 
-  --Gold-500: hsl(39, 89%, 49%);
-  --Gold-600: hsl(28, 76%, 44%);
-  --Blue-500: hsl(230, 89%, 62%);
-  --Blue-700: hsl(229, 64%, 46%);
-  --Red-600: hsl(349, 71%, 52%);
-  --Red-800: hsl(347, 75%, 35%);
-  --Purple-600: hsl(261, 73%, 60%);
-  --Purple-700: hsl(261, 51%, 44%);
-  --Light-blue-400: hsl(189, 59%, 53%);
-  --Light-blue-500: hsl(194, 58%, 42%);
+  --color-gold-500: hsl(39 89% 49%);
+  --color-gold-600: hsl(28 76% 44%);
 
-  /*Neutral */
+  --color-blue-500: hsl(230 89% 62%);
+  --color-blue-700: hsl(229 64% 46%);
 
-  --Navy-900: hsl(229, 25%, 31%);
-  --Blue-700: hsl(229, 64%, 46%);
-  --Gray-600: hsl(246, 11%, 37%);
+  --color-red-600: hsl(349 71% 52%);
+  --color-red-800: hsl(347 75% 35%);
+
+  --color-purple-600: hsl(261 73% 60%);
+  --color-purple-700: hsl(261 51% 44%);
+
+  --color-light-blue-400: hsl(189 59% 53%);
+  --color-light-blue-500: hsl(194 58% 42%);
+
+  --color-white: hsl(0 0% 100%);
+
+  /* Neutral */
+
+  --color-navy-900: hsl(229 25% 31%);
+  --color-grey-600: hsl(246 11% 37%);
+  --color-black-400: hsla(0, 0%, 0%, 0.623);
 
   /* Background */
 
@@ -41,4 +47,5 @@
 
   /* Fonts  */
   --font-primary: 'Barlow Semi Condensed', sans-serif;
+  --font-secondary: 'BarlowSemiCondensed', sans-serif;
 }
