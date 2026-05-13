@@ -1,0 +1,43 @@
+.gameButton-section {
+  background-image: url('../assets/images/bg-pentagon.svg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.gameButton-wrapper {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hover {
+  position: absolute;
+  width: 0rem;
+  height: 0rem;
+  border-radius: 9999px;
+  background-color: rgba(136, 136, 136, 0.171);
+  transition: 0.4s ease;
+  z-index: 0;
+}
+
+.gameButton-styling {
+  @apply p-4 rounded-full cursor-pointer;
+
+  position: relative;
+  z-index: 1;
+}
+
+.inner-styling {
+  @apply bg-white rounded-full p-8 flex justify-center items-center m-auto;
+ 
+  box-shadow: var(--color-grey-400) 0px 6px 2px 0px inset;
+}
+
+.gameButton-wrapper:hover .hover {
+  width: 12rem;
+  height: 12rem;
+}
+
+
