@@ -1,0 +1,24 @@
+@if (isOpen) {
+  <div
+    class="fixed min-h-screen bg-black-400 min-w-screen top-0 z-10 flex justify-center items-center"
+  >
+    <div class="bg-white px-15 py-10 rounded-lg min-h-[60vh] min-w-[30vw]">
+      <div class="flex items-center justify-between mb-2">
+        <h2 class="text-[32px] uppercase text-navy-900">Rules</h2>
+        <button (click)="close()" class="p-2 cursor-pointer">
+          <app-close-icon></app-close-icon>
+        </button>
+      </div>
+      <div class="flex flex-col items-center justify-center">
+        <img src="images/image-rules-bonus.svg" alt="" srcset="" class="h-full w-full" />
+      </div>
+    </div>
+  </div>
+}
+
+<button
+  (click)="open()"
+  class="absolute bottom-5 right-10 px-14 py-2 rounded-lg border-[1.5px] border-white text-white cursor-pointer uppercase tracking-[3px] hover:bg-white hover:text-navy-900 transition-colors"
+>
+  Rules
+</button>
