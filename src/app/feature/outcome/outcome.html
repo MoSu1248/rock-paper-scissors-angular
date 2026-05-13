@@ -1,0 +1,42 @@
+<section
+  class="max-w-[70vw] min-h-[40vh] m-auto flex justify-center items-stretch text-center text-[24px] text-white uppercase"
+>
+  <div class="flex flex-col flex-1 justify-evenly items-center">
+    <h2 class="">You picked</h2>
+    <button
+      class="gameButton-styling min-h-58 min-w-58"
+      [ngClass]="[
+        buttonService.btnStyles[gameService.state.playerChoice],
+        buttonService.btnShadows[gameService.state.playerChoice],
+        gameService.state.outCome,
+      ]"
+    >
+      <div class="inner-styling w-[90%] h-[90%]">
+        <ng-container *ngComponentOutlet="buttonService.iconMap[gameService.state.playerChoice]" />
+      </div>
+    </button>
+  </div>
+  <div class="flex flex-col flex-1 justify-center gap-5">
+    <h3 class="uppercase text-[56px]">You {{ gameService.state.outCome }}</h3>
+    <button
+      (click)="gameReset()"
+      class="uppercase px-10 py-2 rounded-lg border-[1.5px] border-white text-navy-900 cursor-pointer bg-white tracking-[3px] text-[16px] w-fit mx-auto hover:text-red-800"
+    >
+      Play Again
+    </button>
+  </div>
+  <div class="flex flex-col flex-1 justify-evenly items-center">
+    <h2>The House Picked</h2>
+    <button
+      class="gameButton-styling min-h-58 min-w-58"
+      [ngClass]="[
+        buttonService.btnStyles[gameService.state.pcChoice],
+        buttonService.btnShadows[gameService.state.pcChoice],
+      ]"
+    >
+      <div class="inner-styling w-[90%] h-[90%]">
+        <ng-container *ngComponentOutlet="buttonService.iconMap[gameService.state.pcChoice]" />
+      </div>
+    </button>
+  </div>
+</section>

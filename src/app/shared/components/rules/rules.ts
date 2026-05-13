@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
-import { RulesIcon } from '../icons/rules-icon/rules-icon';
-import { CloseIcon } from '../icons/close-icon/close-icon';
+import { CloseIcon } from '../../icons/ui/close-icon/close-icon';
 
 @Component({
   selector: 'app-rules',
-  imports: [RulesIcon, CloseIcon],
+  imports: [CloseIcon],
   templateUrl: './rules.html',
   styleUrl: './rules.css',
 })

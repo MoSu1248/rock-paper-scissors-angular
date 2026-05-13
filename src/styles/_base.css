@@ -5,6 +5,6 @@
   }
 
   body {
-    @apply flex flex-col py-10 overflow-hidden;
+    @apply flex flex-col py-10 overflow-hidden gap-10;
   }
 }
