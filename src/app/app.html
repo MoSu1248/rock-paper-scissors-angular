@@ -1,9 +1,11 @@
 <app-header></app-header>
 
-<main class="main">
-  <section></section>
+<main class="main mt-30">
+  @if (!gameService.state.outCome) {
+    <app-home></app-home>
+  } @else {
+    <app-outcome></app-outcome>
+  }
 </main>
 
 <app-rules></app-rules>
-
-<router-outlet />
