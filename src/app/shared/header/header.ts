@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { Logo } from '../icons/logo/logo';
-
+import { Logo } from '../icons/ui/logo/logo';
+import { gameService } from '../../core/services/gameService.service';
 
 @Component({
   selector: 'app-header',
@@ -8,4 +8,6 @@ import { Logo } from '../icons/logo/logo';
   templateUrl: './header.html',
   styleUrl: './header.css',
 })
-export class Header {}
+export class Header {
+  constructor(public gameService: gameService) {}
+}

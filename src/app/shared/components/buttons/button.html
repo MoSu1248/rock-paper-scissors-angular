@@ -1,0 +1,16 @@
+<section class="gameButton-section grid grid-cols-2 max-w-[20vw] m-auto gap-2">
+  @for (button of buttonService.buttons; track button.name) {
+    <div class="gameButton-wrapper" [ngClass]="buttonService.wrapStyles[button.type]">
+      <div class="hover"></div>
+      <button
+        (click)="onPlayerChoice(button.type)"
+        class="gameButton-styling max-w-38 min-w-38 min-h-38"
+        [ngClass]="[buttonService.btnStyles[button.type], buttonService.btnShadows[button.type]]"
+      >
+        <div class="inner-styling w-30 h-30">
+          <ng-container *ngComponentOutlet="buttonService.iconMap[button.type]" />
+        </div>
+      </button>
+    </div>
+  }
+</section>
