@@ -21,7 +21,7 @@ export class ButtonService {
 
   readonly iconMap = this.BTN_ICON_MAP;
 
-  buttons: BtnModal[]  = [
+  buttons: BtnModal[] = [
     { name: 'Scissors', type: 'scissors' },
     { name: 'Spock', type: 'spock' },
     { name: 'Paper', type: 'paper' },
@@ -35,14 +35,6 @@ export class ButtonService {
     paper: 'bg-blue-500',
     lizard: 'bg-purple-600',
     rock: 'bg-red-600',
-  };
-
-  wrapStyles = {
-    scissors: 'col-span-2',
-    spock: '-translate-x-15 -translate-y-10',
-    paper: 'translate-x-15 -translate-y-10',
-    lizard: '-translate-x-5',
-    rock: 'translate-x-5',
   };
 
   btnShadows = {

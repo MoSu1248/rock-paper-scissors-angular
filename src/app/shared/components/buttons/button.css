@@ -1,0 +1,42 @@
+.scissors {
+  grid-column: span 2;
+  --start-x: 0px; --start-y: 150px;
+  --tx: 0px; --ty: 0px;
+  z-index: 5;
+}
+.spock {
+  --start-x: 98px; --start-y: -10px;
+  --tx: -60px; --ty: -40px;
+  z-index: 4;
+  animation-delay: 0.3s;
+}
+.lizard {
+  --start-x: 98px; --start-y: -170px;
+  --tx: -20px; --ty: 0px;
+  z-index: 3;
+  animation-delay: 0.6s;
+}
+.rock {
+  --start-x: -98px; --start-y: -170px;
+  --tx: 20px; --ty: 0px;
+  z-index: 2;
+  animation-delay: 0.8s;
+}
+.paper {
+  --start-x: -98px; --start-y: -10px;
+  --tx: 60px; --ty: -40px;
+  z-index: 1;
+  animation-delay: 1s;
+}
+
+@keyframes expand-out {
+  0% { transform: translate(var(--start-x), var(--start-y)); }
+  100% { transform: translate(var(--tx), var(--ty)); }
+}
+
+.button-animation {
+  animation-name: expand-out;
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  animation-iteration-count: 1;
+}
