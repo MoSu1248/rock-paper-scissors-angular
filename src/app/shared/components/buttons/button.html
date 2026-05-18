@@ -1,6 +1,6 @@
 <section class="gameButton-section grid grid-cols-2 max-w-[20vw] m-auto gap-2">
   @for (button of buttonService.buttons; track button.name) {
-    <div class="gameButton-wrapper" [ngClass]="buttonService.wrapStyles[button.type]">
+    <div class="gameButton-wrapper button-animation" [ngClass]="[button.type]">
       <div class="hover"></div>
       <button
         (click)="onPlayerChoice(button.type)"
